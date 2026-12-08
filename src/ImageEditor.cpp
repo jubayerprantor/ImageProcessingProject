@@ -758,7 +758,7 @@ int main(int argc, char* argv[])
     if(argc > 1)
         imageName = argv[1];
     else
-        imageName = "dsuPPM.ppm";
+        imageName = "samples/dsuPPM.ppm";
 
     ifstream inputImage(imageName);
     if(!inputImage)
